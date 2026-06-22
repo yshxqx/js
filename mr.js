@@ -55,6 +55,7 @@ let rules = [
             98, 57, 53, 50, 99, 99, 53, 101
         ],
         domains: [
+            '.cloudfront.net',
             '3e8qs.com',
             'cpmg23.com',
             'd27nudycn51u9q.cloudfront.net',
