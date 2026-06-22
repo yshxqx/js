@@ -61,7 +61,8 @@ let rules = [
             'd2m18pn7x0p3im.cloudfront.net',
             'd2wc1l1qxurg5t.cloudfront.net',
             'd2wexzpo1hxhi0.cloudfront.net',
-             'd3odv0gotgylbw.cloudfront.net'
+            'd3odv0gotgylbw.cloudfront.net',
+            'd1ekycxg8oesml.cloudfront.net'
         ]
     },
     {
